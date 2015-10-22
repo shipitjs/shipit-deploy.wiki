@@ -48,7 +48,7 @@ Here is where I had problems. On one side, shipit will use the current drive let
 - rsync would work and properly sync from `D:\workspace` but...
 - ... the copy of the project goes Copies project to `d:\d\workspace`
 
-In the end, I had picked option 1. and I had to make a change in the source code to append the drive letter to rsync's source path. Everything is described in commit [4bbf262a7d7036a2b534ab7233d0152e0d09ba20](https://github.com/vpratfr/shipit-deploy/commit/4bbf262a7d7036a2b534ab7233d0152e0d09ba20). You can then simply add a configuration variable to "default": `"rsyncDrive": "/d"`.
+In the end, I had picked option 1. and I had to make a change in the source code to append the drive letter to rsync's source path. Everything is described in [that commit of my pull request](https://github.com/vpratfr/shipit-deploy/commit/4bbf262a7d7036a2b534ab7233d0152e0d09ba20). You can then simply add a configuration variable to "default": `"rsyncDrive": "/d"`.
 
 ## Troubleshooting
 
@@ -57,4 +57,3 @@ In the end, I had picked option 1. and I had to make a change in the source code
 Rsync prefers to use its own ssh.exe version. If gitbash is installed (or any other program offering its own ssh.exe), make sure that the ssh.exe used by default is the one from the rsync folder. 
 
 Hint: this could be done by making sure the rsync folder comes first in the PATH
-
